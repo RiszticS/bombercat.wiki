@@ -135,25 +135,25 @@ SO THAT: Ki tudok lépni a játékból
 
 # Használati eset diagram
 
-![bomberman.png](uploads/409e2736086df6b8fb8b0f2f3723fe9c/bomberman.png)
+![bomberman.png](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/bomberman.png)
 
 # Osztálydiagram
 
-![osztalydiagram.png](uploads/9e7f8321142f36c22d47d36f66bc5e90/osztalydiagram.png)
+![osztalydiagram.png](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/osztalydiagram.png)
 
 # Felhasználói felület terv
 
 ## Főmenü
 
-![mainmenu](uploads/c3d00f0023ec887dd119cd00f5bf8959/mainmenu.jpg)
+![mainmenu](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/mainmenu.jpg)
 
 ## Pálya szerkesztő
 
-![mapeditor](uploads/3206e7e8fb035561c2c36202b7d3eeee/mapeditor.jpg)
+![mapeditor](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/mapeditor.jpg)
 
 ## Játékosszám kiválasztása
 
-![playerselection.jpg](uploads/857e4be64588f7fde91514cd92cee424/playerselection.jpg)
+![playerselection.jpg](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/playerselection.jpg)
 
 ## Pálya kiválasztása
 
@@ -161,26 +161,26 @@ SO THAT: Ki tudok lépni a játékból
 
 ## Pálya
 
-![gamespace.jpg](uploads/93a66f15f9290ce584585847d2bc3e35/gamespace.jpg)
+![gamespace.jpg](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/gamespace.jpg)
 
 ## Pause menü
 
-![pausemenu.jpg](uploads/b09472445c5980902ebc9a3311456142/pausemenu.jpg)
+![pausemenu.jpg](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/pausemenu.jpg)
 
 ## Karakterek
 
 ### Player 1
 
-![astronaut](uploads/1ad1e021b251e9514449fecc7fb561e1/astronaut.png)
+![astronaut](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/astronaut.png)
 
 ### Player 2
 
-![astronaut2](uploads/e07bbcad3aa0ec9ff34b5e0e4111cd98/astronaut2.png)
+![astronaut2](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/astronaut2.png)
 
 ### Idle animáció
 
-![astronaut](uploads/3bd4158132c924a9f20ed8203ccc7e37/astronaut.gif)
+![astronaut](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/astronaut.gif)
 
 ## Grafika
 
-![mockup.png](uploads/3257d7f1aaa1166b92c7197ca74fcb42/mockup.png)
+![mockup.png](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/mockup.png)
