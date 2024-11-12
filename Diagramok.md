@@ -177,10 +177,6 @@ SO THAT: Ki tudok lépni a játékból
 
 ![astronaut2](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/astronaut2.png)
 
-### Idle animáció
-
-![astronaut](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/astronaut.gif)
-
 ## Grafika
 
 ![mockup.png](https://github.com/RiszticS/bombercat/blob/30b08f78935701ac63d1fa7e4c8cfeabca6239f4/readme/mockup.png)
